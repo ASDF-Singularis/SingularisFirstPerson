@@ -29,7 +29,7 @@ ASingularisFirstPersonCharacter::ASingularisFirstPersonCharacter()
 
 	static ConstructorHelpers::FClassFinder<UAnimInstance> FirstPersonAnimInstanceClassFinder(
 		TEXT(
-			"/SingularisFirstPerson/Anims/ABP_FP_Copy.ABP_FP_Copy_C"
+			"/SingularisFirstPerson/FirstPerson/Anims/ABP_FP_Copy.ABP_FP_Copy_C"
 		)
 	);
 
